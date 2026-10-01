@@ -1,0 +1,6 @@
+{
+  "name": "CROCPLUS - AI LLM Builder",
+  "description": "Professional LLM builder, distributed GPU training orchestrator, model version control, real-time training telemetry, and deployment pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
